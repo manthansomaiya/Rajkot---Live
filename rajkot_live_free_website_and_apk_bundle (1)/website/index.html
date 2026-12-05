@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="gu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8e2430">
+  <meta name="description" content="Rajkot city news, local updates, events and useful information in Gujarati.">
+  <title>Rajkot Live – રાજકોટ લાઈવ</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brandmark">ર</div>
+  <div><div class="brand">RAJKOT LIVE</div><div class="tagline">તમારા શહેરના તાજા અપડેટ્સ</div></div>
+  <button id="installBtn" class="install" hidden>Install App</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">YOUR CITY. YOUR UPDATES.</div>
+    <h1>નમસ્તે રાજકોટ 👋</h1>
+    <p>શહેરની ખબર, એક જ જગ્યાએ.</p>
+    <div class="hero-actions">
+      <button id="refreshBtn">↻ સમાચાર રિફ્રેશ કરો</button>
+      <span id="updated" aria-live="polite">તાજા અપડેટ્સ</span>
+    </div>
+  </section>
+  <section class="toolbar">
+    <div><h2>તાજા સમાચાર</h2><p>રાજકોટ અને આસપાસના અપડેટ્સ</p></div>
+    <span class="live"><i></i> LIVE FEED</span>
+  </section>
+  <div id="status" class="status">સમાચાર લોડ થઈ રહ્યા છે…</div>
+  <section id="news" class="news-grid" aria-live="polite"></section>
+  <section class="info">
+    <h3>વિશ્વસનીય માહિતી માટે</h3>
+    <p>આ સાઇટ પસંદ કરેલા જાહેર RSS સ્ત્રોતમાંથી હેડલાઇન અને ટૂંકું વર્ણન બતાવે છે. સંપૂર્ણ લેખ માટે મૂળ પ્રકાશકની વેબસાઇટ ખોલો. પ્રકાશકની સામગ્રી, સુધારાઓ અને ઉપલબ્ધતા માટે મૂળ સ્ત્રોત જવાબદાર છે.</p>
+    <a href="https://gujaratpost.in/" target="_blank" rel="noopener">Gujarat Post ખોલો ↗</a>
+  </section>
+</main>
+<footer>© <span id="year"></span> Rajkot Live · સ્થાનિક સમાચાર રીડર</footer>
+<script src="./app.js"></script>
+</body>
+</html>
